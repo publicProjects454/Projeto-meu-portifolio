@@ -1,0 +1,144 @@
+
+.footbar p, .footbar h1, .footbar h2, .footbar h3, .footbar h4, .footbar h5, .footbar h6 {
+    margin: 0;
+}
+
+.footer-wrapper {
+    background: #000;
+    padding: 20px; 
+}
+
+.footbar {
+    position: relative;
+    background: #050505;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    padding: 100px 80px 40px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+
+.footer-glow {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255,255,255,0.05), transparent 70%);
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+.footer-bg-text {
+    position: absolute;
+    bottom: -5%; 
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 15vw;
+    font-weight: 900;
+    color: rgba(255,255,255,0.02);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 1;
+    text-transform: uppercase;
+}
+
+
+.footbar-container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.footer-col h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col li, .footer-col a {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.footer-col li:hover, .footer-col a:hover {
+    color: #fff;
+}
+
+
+.rights {
+    position: relative;
+    z-index: 2;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 30px;
+    text-align: center;
+}
+
+.rights p {
+    font-size: 13px;
+    color: #555;
+}
+
+
+@media (max-width: 1024px) {
+    .footbar-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px;
+    }
+    
+    .footbar {
+        padding: 80px 40px 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footbar-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-bg-text {
+        font-size: 20vw;
+    }
+}
+
+@media (max-width: 480px) {
+    .footbar {
+        padding: 60px 20px 30px;
+        border-radius: 20px 20px 0 0;
+    }
+
+    .footbar-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .footer-bg-text {
+        display: none; 
+    }
+    
+    .rights p {
+        font-size: 12px;
+    }
+}
